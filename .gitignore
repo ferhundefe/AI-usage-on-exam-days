@@ -1,0 +1,11 @@
+# Raw AI conversation exports – never commit
+data/raw/
+*.zip
+conversations.json
+*.json
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
